@@ -1,0 +1,39 @@
+DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Неоновый Раннер</title>
+<style>
+    body { 
+        margin: 0; 
+        overflow: hidden; 
+        background: #0d0e15; 
+        font-family: Arial, sans-serif;
+    }
+    #gameCanvas { 
+        display: block; 
+        background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800');
+        background-size: cover;
+        background-position: center;
+    }
+    .ui-layer {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: #fff;
+        font-size: 24px;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    }
+    .controls { 
+        position: absolute; 
+        bottom: 30px; 
+        width: 100%; 
+        display: flex; 
+        justify-content: center; 
+    }
+    .jump-btn { 
+        width: 100px; 
+        height: 100px; 
+        font-size: 18px
